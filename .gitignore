@@ -1,0 +1,5 @@
+shape-data/
+*.xlsx
+Zillow Forecasted Data.csv
+output.png
+__pycache__/
